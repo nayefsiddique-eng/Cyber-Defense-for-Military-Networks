@@ -54,3 +54,7 @@ npm-debug.log*
 
 # MacOS
 .DS_Store
+*.db
+*.sqlite3
+.venv/
+temp.txt

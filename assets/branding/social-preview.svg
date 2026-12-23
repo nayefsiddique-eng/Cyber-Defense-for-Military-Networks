@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="MILITARY CYBER RANGE">
+  <rect width="1280" height="640" fill="#08090B"/>
+  <rect x="36" y="36" width="1208" height="568" fill="#0D0F13" stroke="#15171C" stroke-width="1.5"/>
+  <line x1="36" y1="104" x2="1244" y2="104" stroke="#15171C" stroke-width="1.5"/>
+  <line x1="860" y1="104" x2="860" y2="604" stroke="#15171C" stroke-width="1.5"/>
+
+  <text x="76" y="78" fill="#63748A" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="2.6">OBSIDIAN INTELLIGENCE  //  DIGITAL TWIN &amp; OCSF TELEMETRY</text>
+  <text x="1204" y="78" text-anchor="end" fill="#63748A" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="2">NAYEFSIDDIQUE-ENG</text>
+
+  <text x="76" y="268" fill="#E8EBF0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="54" font-weight="600" letter-spacing="2">MILITARY CYBER RANGE</text>
+  <line x1="76" y1="306" x2="210" y2="306" stroke="#A6ADB8" stroke-width="2"/>
+  <text x="76" y="362" fill="#A6ADB8" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="21">6-enclave defense network simulator with OCSF v1.3.0 streams &amp; kill-chain ML.</text>
+  <text x="76" y="544" fill="#63748A" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" letter-spacing="1.8">DEFENSIVE SECURITY  ·  APPLIED RESEARCH  ·  VERIFIED ARCHITECTURE</text>
+
+  <g transform="scale(1.22) translate(-115, -18)">
+        <polygon points="998.0,228.0 1051.7,259.0 1051.7,321.0 998.0,352.0 944.3,321.0 944.3,259.0" fill="none" stroke="#63748A" stroke-width="0.9"/>
+        <circle cx="998.0" cy="228.0" r="5" fill="#08090B" stroke="#A6ADB8" stroke-width="1"/><circle cx="1051.7" cy="259.0" r="5" fill="#08090B" stroke="#A6ADB8" stroke-width="1"/><circle cx="1051.7" cy="321.0" r="5" fill="#08090B" stroke="#A6ADB8" stroke-width="1"/><circle cx="998.0" cy="352.0" r="5" fill="#08090B" stroke="#A6ADB8" stroke-width="1"/><circle cx="944.3" cy="321.0" r="5" fill="#08090B" stroke="#A6ADB8" stroke-width="1"/><circle cx="944.3" cy="259.0" r="5" fill="#08090B" stroke="#A6ADB8" stroke-width="1"/>
+        <circle cx="998" cy="290" r="4" fill="#E8EBF0"/>
+        <circle r="2.6" fill="#E8EBF0"><animateMotion dur="9.5s" repeatCount="indefinite" path="M 998.0 228.0 L 1051.7 259.0 L 1051.7 321.0 L 998.0 352.0 L 944.3 321.0 L 944.3 259.0 Z"/></circle></g>
+</svg>
