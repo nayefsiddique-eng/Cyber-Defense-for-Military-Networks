@@ -22,6 +22,23 @@
 
 ---
 
+<!-- portfolio-project-index -->
+## Engineering at a glance
+
+*Simulated cyber range · Normalized telemetry · Detection research*
+
+| Simulate | Normalize | Analyze |
+| :--- | :--- | :--- |
+| Generate controlled multi-enclave network scenarios. [Source](src) | Produce structured telemetry for detection experiments. [Source](src) | Inspect detection outputs in the dashboard and test harness. [Source](frontend) |
+
+**Explore the repository**
+
+[Simulation source](src) · [Demo pipeline](demo_pipeline.py) · [Test suite](tests) · [Documentation](docs) · [Container setup](docker-compose.yml)
+
+**Verification and scope:** The [tests](tests) cover deterministic generation and detection contracts. Performance figures in this README refer to simulated, held-out scenarios—not operational defense-network deployments.
+
+---
+
 ## 📌 Core Features
 
 - **Digital Twin Enclaves**: Simulates 36 network assets across 6 military domains (DMZ, NIPRNet, Tactical Operations Center, SIPRNet, Tactical Edge, and SCADA control systems).
