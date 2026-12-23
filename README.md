@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/branding/obsidian-banner.svg" alt="CYBER RANGE — Digital twin for defense evaluation" width="100%"/>
+</p>
+
 <h1 align="center">🎖️ Cyber Defense for Military Networks</h1>  
 <p align="center">
 **Digital Twin Cyber Range & OCSF-Normalized Telemetry Generator**
